@@ -8,8 +8,8 @@
     "storeUrl": "",
     "storeUrlProd": "",
     "storeUrlDev": "",
-    "bannerUnit": "",
-    "rewardedUnit": ""
+    "bannerUnit": "ca-app-pub-2066803851976714/3382038237",
+    "rewardedUnit": "ca-app-pub-2066803851976714/5309363423"
   },
   "ios": {
     "minVersion": "1.0.0-1",
