@@ -4,7 +4,7 @@
   "rewardedAdFreeHours": 12,
   "android": {
     "minVersion": "1.0.0-1",
-    "latestVersion": "1.0.0-1",
+    "latestVersion": "1.0.0-35",
     "storeUrl": "",
     "storeUrlProd": "",
     "storeUrlDev": "",
